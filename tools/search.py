@@ -1,1 +1,1 @@
-def serper_search(q): pass
+# Query length fix
