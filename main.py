@@ -1,1 +1,2 @@
-# Process order fix
+import yaml, os
+path = os.path.join(os.path.dirname(__file__), 'config/settings.yaml')
