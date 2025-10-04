@@ -1,2 +1,1 @@
-import yaml, os
-path = os.path.join(os.path.dirname(__file__), 'config/settings.yaml')
+# PDF export logic
