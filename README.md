@@ -1,2 +1,2 @@
 # crewai-research-agent
-![Architecture](arch.png)
+Example output summary...
